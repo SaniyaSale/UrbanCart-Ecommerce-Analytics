@@ -36,7 +36,7 @@ Key Business Findings
 7. West Region Electronics customer ratings declined by approximately 22%.
 
 Dashboard Preview
-
+UrbanCart_dashboard.png
 
 Business Recommendations
 - Investigate the reasons behind the significant decline in West Region performance.
