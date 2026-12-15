@@ -49,7 +49,7 @@ Project Files
 - UrbanCart_Analysis.xlsx – Excel analysis and dashboard.
 - UrbanCart_Business_Story.ppt – Business presentation.
 - UrbanCart_Business_storypdf.pdf – Presentation in PDF format.
-- UrbanCart_dashboard.png – Dashboard preview.
+- UrbanCart_dashboard.png – ![UrbanCart Dashboard](UrbanCart_dashboard.png)
 
 Conclusion
 This project demonstrates how Microsoft Excel can be used to analyse e-commerce data, identify business performance gaps and communicate insights through an interactive dashboard.
